@@ -8,7 +8,7 @@ Passionate about transforming raw data into meaningful insights and creating int
 </p>
 
 <p>
-  <a href="[https://www.linkedin.com/in/lakshya-yadav-482a68247/](https://www.linkedin.com/in/khushi-dewan-3157b932a/)" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aswin-barath" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/khushi-dewan-3157b932a/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aswin-barath" height="30" width="40" /></a>
 &nbsp;
 <a href="https://www.instagram.com/khushidewan0/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aswin_barath_" height="30" width="40" /></a>
 &nbsp;
