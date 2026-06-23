@@ -1,25 +1,25 @@
-```markdown
-# Hi 👋, I'm Khushi Dewan
 
-<h3 align="center">📊 Aspiring Data Analyst | Power BI | SQL | Python | Excel</h3>
+# Welcome to [Khushi Dewan's](/) profile! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></a>
 
-<p align="center">
+<h3>📊 Aspiring Data Analyst | Power BI | SQL | Python | Excel</h3>
+
+<p>
 Passionate about transforming raw data into meaningful insights and creating interactive dashboards for data-driven decision-making.
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin-profile/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:khushidewan@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<p>
+  <a href="[https://www.linkedin.com/in/lakshya-yadav-482a68247/](https://www.linkedin.com/in/khushi-dewan-3157b932a/)" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aswin-barath" height="30" width="40" /></a>
+&nbsp;
+<a href="https://www.instagram.com/khushidewan0/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aswin_barath_" height="30" width="40" /></a>
+&nbsp;
+
+
+
 
 ---
 
 <img align="right" alt="Coding" width="350"
-src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWhsNnJjZHNqNm1vNmE5Y2Q1YTZhMGN6eXB0eWg4Ym1yYzhmN3FydCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/26tn33aiTi1jkl6H6/giphy.gif">
+src="https://github.com/AswinBarath/AswinBarath/blob/master/coding.gif?raw=true">
 
 ## 👩‍💻 About Me
 
@@ -28,7 +28,7 @@ src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWhsNnJjZHNqNm1vNmE5Y2Q1YT
 - 📈 Interested in Data Visualization and Business Intelligence
 - 💡 Exploring Machine Learning and Data Analytics
 - 💬 Ask me about **Power BI, SQL, Excel and Python**
-- 📫 Reach me at **khushidewan@gmail.com**
+- 📫 Reach me at **khushidewan0@gmail.com**
 
 ---
 
@@ -75,22 +75,6 @@ src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWhsNnJjZHNqNm1vNmE5Y2Q1YT
 - Python for Data Analysis
 - Data Cleaning with Pandas
 - Dashboard Development
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KhushiDewan&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KhushiDewan&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhushiDewan&layout=compact&theme=tokyonight" />
-</p>
 
 ---
 
