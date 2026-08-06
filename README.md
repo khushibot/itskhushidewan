@@ -23,7 +23,7 @@ src="https://github.com/AswinBarath/AswinBarath/blob/master/coding.gif?raw=true"
 
 ## 👩‍💻 About Me
 
-- 🎓 Data Analyst Fresher
+- 🎓 Junior Data Analyst 
 - 🌱 Currently learning **Power BI, SQL, Python and Excel**
 - 📈 Interested in Data Visualization and Business Intelligence
 - 💡 Exploring Machine Learning and Data Analytics
